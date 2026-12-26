@@ -32,7 +32,7 @@ export function Controls(p: Props) {
   const [tab, setTab] = useState(0);
   const id = useId();
   return (
-    <div className="flex-1 lg:min-h-0 lg:overflow-y-auto" inert={p.busy}>
+    <div className="isolate flex-1 lg:min-h-0 lg:overflow-y-auto" inert={p.busy}>
       <div className={`flex flex-col gap-6 p-4 transition-opacity ${p.busy ? "opacity-50" : ""}`}>
         <section className="flex flex-col gap-2">
           <Button variant={p.sample ? "primary" : "secondary"} leadingIcon={Upload} onClick={p.onPick} className="w-full">
